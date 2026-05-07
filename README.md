@@ -1,5 +1,9 @@
 # Leave Management System
 
+
+## Demo Video
+
+Watch the project walkthrough on Loom: https://www.loom.com/share/54114da990d941d4ab195f8e7089ec25
 ## Overview
 
 Leave Management System is a full-stack application for employee leave tracking and admin approval workflows. It includes authentication, leave requests, request review, leave balance tracking, dashboard analytics, search and filters, and request edit/delete actions.
